@@ -1,0 +1,118 @@
+# Terraform State Files
+# These contain sensitive data and should never be committed
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+terraform.tfstate.d/
+
+# Terraform Crash Logs
+crash.log
+crash.*.log
+
+# Terraform Variable Files
+# Exclude files that may contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Environment Variables
+# Contains iDRAC credentials
+evn
+.env
+.envrc
+
+# Terraform Directories
+.terraform/
+.terraform.lock.hcl
+
+# Terraform Plan Files
+*.tfplan
+tfplan
+
+# Override Files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI Configuration Files
+.terraformrc
+terraform.rc
+
+# Backup and Temporary Files
+*.bak
+*.backup
+*.tmp
+*~
+.*.swp
+.*.swo
+
+# State Backups Directory
+backups/
+state-backup*.json
+state-report*.txt
+
+# SSH Keys
+*.pem
+*.key
+id_rsa*
+*.pub
+
+# Certificate Files
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-*
+*.code-workspace
+.project
+.settings/
+.classpath
+
+# Python (if using Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.venv
+
+# Node modules (if using Node tools)
+node_modules/
+package-lock.json
+
+# Log Files
+*.log
+logs/
+
+# Output Files
+output/
+reports/
+
+# Test Files
+test-*.txt
+test-*.json
+
+# Sensitive Documentation
+*-credentials.*
+*-secrets.*
+passwords.txt
+
+# Local Testing
+local-test/
+scratch/
+temp/
+
